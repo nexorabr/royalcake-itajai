@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Royal Cake | Padaria e Confeitaria em Itajaí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--preto:#0d0b0a;--carvao:#1c1613;--ouro:#d9ab3f;--ouro-e:#7a5410;--creme:#f7efdf;--choc:#3a2014;--mor:#c8283c;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',sans-serif;background:var(--creme);color:var(--preto);line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.cz{font-family:Cinzel,serif;line-height:1.08}
+section{padding:64px var(--m)}
+.wrap{max-width:1120px;margin:0 auto}
+.btn{display:inline-block;background:var(--ouro);color:var(--preto);font-weight:700;padding:15px 26px;text-decoration:none;border:2px solid var(--preto);box-shadow:4px 4px 0 var(--preto);min-height:48px}
+.btn.sm{padding:10px 18px;font-size:.92rem;min-height:44px}
+.btn.ghost{background:transparent;color:var(--creme);border-color:var(--ouro);box-shadow:4px 4px 0 var(--ouro)}
+.kick{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ouro-e);margin-bottom:12px}
+.dark .kick{color:var(--ouro)}
+/* topo */
+.topo{background:var(--preto);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{position:relative;aspect-ratio:4/3.4;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--preto))}
+.topo .tx{padding:8px var(--m) 52px}
+.topo .marca{display:flex;align-items:center;gap:10px;margin-bottom:22px;color:var(--ouro);font-family:Cinzel,serif;font-weight:700;letter-spacing:.18em;font-size:.9rem}
+.topo h1{font-size:clamp(2.5rem,11vw,4.6rem);font-weight:900;color:var(--creme);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--ouro)}
+.topo p{max-width:34ch;color:#e6dac3;margin-bottom:26px;font-size:1.05rem}
+.bt{display:flex;flex-wrap:wrap;gap:14px}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(900px,100vh)}.topo .foto{aspect-ratio:auto;order:2}.topo .foto::after{inset:0 auto 0 0;width:25%;height:auto;background:linear-gradient(90deg,var(--preto),transparent)}.topo .tx{order:1;align-self:center;padding:60px 56px 60px max(var(--m),calc((100vw - 1120px)/2))}}
+/* faixa */
+.faixa{background:var(--ouro);padding:22px var(--m);border-block:3px solid var(--preto)}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:center;justify-content:center;text-align:center}
+.faixa b{font-family:Cinzel,serif;font-size:2.2rem}
+.faixa span{font-weight:500}
+/* vitrine */
+.vit h2,.dep h2,.gal h2,.casa h2,.ped h2,.duv h2,.hor h2{font-size:clamp(1.9rem,7vw,3rem);margin-bottom:12px;font-weight:700}
+.vit .intro{max-width:46ch;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:2px solid var(--preto);box-shadow:6px 6px 0 var(--preto);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/3.4}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;align-items:flex-start}
+.cb h3{font-size:1.35rem}
+.cb p{flex:1;color:#3b332d}
+@media(min-width:700px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:nth-child(1),.card:nth-child(2),.card:nth-child(3){grid-column:span 2}}
+/* casa */
+.dark{background:var(--preto);color:var(--creme)}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center}
+.casa .pic{border:3px solid var(--ouro)}
+.casa .pic img{width:100%}
+.casa p{color:#e6dac3;max-width:46ch;margin-bottom:14px}
+@media(min-width:900px){.casa .g{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.frase{background:var(--choc);color:var(--creme);text-align:center;padding:72px var(--m)}
+.frase p{font-family:Cinzel,serif;font-size:clamp(1.6rem,6.4vw,3rem);font-weight:700;max-width:22ch;margin:0 auto;line-height:1.2}
+.frase small{display:block;margin-top:18px;color:var(--ouro);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}
+/* galeria */
+.gal .gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.gal .gg img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid var(--preto)}
+.gal .gg img:first-child{grid-column:span 2;aspect-ratio:16/10}
+@media(min-width:800px){.gal .gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .gg img:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;height:100%}}
+/* depoimentos */
+.dep{background:var(--ouro)}
+.dep .dg{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:26px}
+.dep blockquote{background:var(--creme);border:2px solid var(--preto);box-shadow:5px 5px 0 var(--preto);padding:24px;display:flex;flex-direction:column;gap:14px}
+.dep blockquote p{font-size:1.05rem}
+.dep cite{font-style:normal;font-weight:700;font-size:.9rem;color:var(--ouro-e)}
+.dep .st{color:var(--mor);letter-spacing:.2em}
+@media(min-width:900px){.dep .dg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--choc);color:var(--creme)}
+.ped form{background:var(--creme);color:var(--preto);border:3px solid var(--ouro);padding:26px;max-width:640px;display:flex;flex-direction:column;gap:16px;margin-top:22px}
+.ped fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ped legend{font-family:Cinzel,serif;font-weight:700;font-size:1.2rem;margin-bottom:12px}
+.ped fieldset label{border:2px solid var(--preto);padding:10px 16px;font-weight:500;background:#fff;display:flex;align-items:center}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--preto);color:var(--ouro)}
+.ped label:has(:focus-visible){outline:3px solid var(--mor);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--preto);padding:10px 12px;font-family:inherit;background:#fff}
+.ped [data-msg]{background:#efe3c9;padding:14px;font-size:.95rem;border-left:5px solid var(--ouro-e)}
+.ped .btn{text-align:center}
+/* duvidas */
+.duv .wrap{max-width:760px}
+details{border-bottom:2px solid var(--preto)}
+summary{font-family:Cinzel,serif;font-weight:700;font-size:1.1rem;padding:14px 0}
+details p{padding:0 0 18px;max-width:60ch}
+/* horario */
+.hor .hg{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin-top:22px}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid #00000033}
+.hor li b{font-weight:700}
+.end{background:var(--preto);color:var(--creme);padding:28px;border:3px solid var(--ouro)}
+.end h3{color:var(--ouro);margin-bottom:10px}
+.end p{margin-bottom:18px}
+@media(min-width:800px){.hor .hg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{background:var(--preto);color:#bda;padding:32px var(--m) 110px;text-align:center;font-size:.9rem;color:#d8ccb4}
+footer b{font-family:Cinzel,serif;color:var(--ouro);display:block;font-size:1.2rem;margin-bottom:6px}
+.fixo{position:fixed;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{display:none}footer{padding-bottom:32px}}
+</style></head><body>
+<header class="topo dark">
+<div class="foto"><img src="img/hero-flow.jpg" alt="Fatia de bolo de chocolate da Royal Cake" fetchpriority="high"></div>
+<div class="tx"><div class="marca" data-abre="0">&#9812; ROYAL CAKE &middot; ITAJAÍ</div>
+<h1 data-abre="1">Padaria e <em>confeitaria</em> de verdade</h1>
+<p data-abre="2">Bolos, tortas, salgados e café no Dom Bosco. Escolha o que quer e peça direto no WhatsApp.</p>
+<div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir pelo WhatsApp</a><a data-btn class="btn ghost" href="#vitrine">Ver os produtos</a></div></div>
+</header>
+<div class="faixa"><div class="wrap"><b>4,7</b><span>nota no Google, com 358 avaliações</span><span>Dom Bosco, Itajaí</span></div></div>
+<section class="vit" id="vitrine"><div class="wrap"><p class="kick">A vitrine</p><h2>O que você encontra por lá</h2><p class="intro">Toque em "Pedir este" e a mensagem já sai pronta no WhatsApp.</p><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo de chocolate" loading="lazy"></div><div class="cb"><h3>Bolo de chocolate</h3><p>Camadas de bolo de chocolate com creme de chocolate, barras de chocolate por cima e recheio crocante.</p><a data-btn class="btn sm" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%3A%20Bolo%20de%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cheese-flow.jpg" alt="Torta branca com chocolate" loading="lazy"></div><div class="cb"><h3>Torta branca com chocolate</h3><p>Fatias de torta branca com um bico de creme de chocolate em cada uma.</p><a data-btn class="btn sm" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%3A%20Torta%20branca%20com%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/morango.jpg" alt="Torta de morango" loading="lazy"></div><div class="cb"><h3>Torta de morango</h3><p>Coberta de morangos frescos e creme em bicos, do jeito que aparece na foto.</p><a data-btn class="btn sm" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%3A%20Torta%20de%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa de doces e salgados" loading="lazy"></div><div class="cb"><h3>Mesa de doces e salgados</h3><p>Pãezinhos, biscoitos, docinhos, tortinhas e bolo, tudo na mesma mesa.</p><a data-btn class="btn sm" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%3A%20Mesa%20de%20doces%20e%20salgados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/omelete.jpg" alt="Omelete com café" loading="lazy"></div><div class="cb"><h3>Omelete com café</h3><p>Omelete com cebolinha e café com leite, servidos juntos.</p><a data-btn class="btn sm" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%3A%20Omelete%20com%20caf%C3%A9.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></div></section>
+<section class="casa dark"><div class="wrap g"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Royal Cake, padaria e confeitaria" loading="lazy"></div></div>
+<div data-entra="sobe"><p class="kick">A casa</p><h2>Padaria e Confeitaria na Rua Indaial</h2><p>A fachada preta com a coroa dourada é fácil de achar no Dom Bosco. Na porta está escrito: "Um bom dia começa depois de um café e um sorriso."</p><p>Entre, olhe a vitrine e escolha na hora. Para encomendar uma torta inteira, chame no WhatsApp.</p><a data-btn class="btn" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20encomendar.%20Como%20funciona%3F" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+<div class="frase"><p data-palavras>Um bom dia começa depois de um café e um sorriso.</p><small>Escrito na porta da Royal Cake</small></div>
+<section class="gal"><div class="wrap"><p class="kick">Galeria</p><h2>Mais de perto</h2><div class="gg"><img src="img/bolo-recheio.jpg" alt="Foto de produto da Royal Cake" loading="lazy"><img src="img/cheese-2.jpg" alt="Foto de produto da Royal Cake" loading="lazy"><img src="img/morango-flow.jpg" alt="Foto de produto da Royal Cake" loading="lazy"><img src="img/mesa-docinhos.jpg" alt="Foto de produto da Royal Cake" loading="lazy"><img src="img/mesa-paes.jpg" alt="Foto de produto da Royal Cake" loading="lazy"><img src="img/mesa-biscoitos.jpg" alt="Foto de produto da Royal Cake" loading="lazy"><img src="img/cafe.jpg" alt="Foto de produto da Royal Cake" loading="lazy"></div></div></section>
+<section class="dep"><div class="wrap"><p class="kick" style="color:var(--preto)">Clientes</p><h2>Quem deu 5 estrelas</h2><div class="dg">
+<blockquote data-entra="sobe"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>"O bolo de morango com natas deles é muito bom, vem muito morango e é doce na medida certa! Dá para ver pelo sabor que é feito com ótimos ingredientes! Qualidade ótima e preço justo!"</p><cite>Álisson N., no Google</cite></blockquote>
+<blockquote data-entra="sobe"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>"Apesar do nome, a Royal Cake é muito mais que "cake". Os bolos são maravilhosos, as cucas deliciosas (experimentem a de vinho!), mas os salgados também valem a pedida."</p><cite>Maria Fernanda P., no Google</cite></blockquote>
+<blockquote data-entra="sobe"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>"O que mais me encanta é o atendimento acolhedor: as atendentes são simpáticas, atenciosas e tratam todos com carinho, sem qualquer frescura."</p><cite>Fabio F., no Google</cite></blockquote>
+</div></div></section>
+<section class="ped"><div class="wrap"><p class="kick" style="color:var(--ouro)">Monte o pedido</p><h2>Diga o que quer, a mensagem sai pronta</h2>
+<form data-pedido="5547999557336" data-oi="Oi, Royal Cake! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo de chocolate" checked>Bolo de chocolate</label><label><input type="checkbox" value="torta branca com chocolate">Torta branca com chocolate</label><label><input type="checkbox" value="torta de morango">Torta de morango</label><label><input type="checkbox" value="doces e salgados">Doces e salgados</label><label><input type="checkbox" value="omelete com café">Omelete com café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Royal Cake! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5547999557336" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><p class="kick">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço um pedido?</summary><p>Marque o que quer em "Monte o pedido" e toque em enviar. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h30 às 12h e das 14h às 19h30. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Rua Indaial, 790, Dom Bosco, Itajaí, SC.</p></details>
+<details><summary>Dá para encomendar uma torta inteira?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="hor"><div class="wrap"><p class="kick">Horário e endereço</p><h2>Venha tomar um café</h2><div class="hg"><ul>
+<li><b>Segunda a sábado</b><span>6h30 às 12h<br>14h às 19h30</span></li><li><b>Domingo</b><span>Fechado</span></li></ul>
+<div class="end"><h3>Royal Cake</h3><p>R. Indaial, 790<br>Dom Bosco, Itajaí - SC<br>CEP 88303-302</p><a data-btn class="btn" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></div></section>
+<footer><b>ROYAL CAKE</b>Padaria e Confeitaria &middot; Itajaí, SC</footer>
+<a data-btn class="btn fixo" href="https://wa.me/5547999557336?text=Oi%2C%20Royal%20Cake%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function u(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',u,{passive:true});u()})()</script>
+<script src="kit.js" defer></script></body></html>
